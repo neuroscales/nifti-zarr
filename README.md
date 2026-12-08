@@ -1,4 +1,4 @@
-[![GitHub Release](https://img.shields.io/github/v/release/neuroscales/nifti-zarr?include_prereleases&sort=semver&label=GitHub%20Release&logo=github)](https://github.com/neuroscales/nifti-zarr/releases)
+[![Release](https://img.shields.io/github/v/release/neuroscales/nifti-zarr?include_prereleases&sort=semver&label=Release&logo=github)](https://github.com/neuroscales/nifti-zarr/releases)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24407399.svg)](https://doi.org/10.5281/zenodo.24407399)
 
 # NIfTI-Zarr: Specification for storing NIfTI images in Zarr
