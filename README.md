@@ -1,10 +1,10 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24407399.svg)](https://doi.org/10.5281/zenodo.24407399)
 
-# NIfTI-Zarr draft specification
+# NIfTI-Zarr: Specification for storing NIfTI images in Zarr
 
 * Status of this document: release candidate
 * Editor: Yael Balbastre <y.balbastre at ucl.ac.uk>
-* Version: 1.0.rc1
+* Version: 1.0.0rc1
 
 ## Abstract
 
